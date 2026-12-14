@@ -60,8 +60,9 @@ We do not use any of this for advertising or profiling, and we do not sell or re
   are saved on the same server and copied each night to a backup drive Memori Studios owns. Only the
   developer has access.
 - Attached files are deleted from the server and the backup after **1 year**.
-- Message text and usernames are deleted from the database after **1 year**, or sooner when the
-  post is deleted from Discord. <CHECK: needs a retention job for discord_messages before this is true>
+- Message text and usernames are kept in the database while they are needed to track and fix the bug
+  or answer the suggestion. When you ask us to remove a post (see below), it is deleted from the
+  database.
 - Database backups are kept for up to 60 days, so a deleted item can remain in a backup for up to
   60 days more.
 - Cards on the task boards are kept while they are useful for fixing and verifying a bug or
@@ -76,10 +77,11 @@ else.
 
 ## Your choices
 
-- You can edit or delete your own posts at any time. The Bot picks up edits to recent posts, and a
-  deleted post is removed from the Bot's database on its next pass.
-- To have a report or suggestion removed from the task boards and backups as well, email the address
-  above and name the post. We will remove it.
+- You can edit or delete your own posts at any time. The Bot picks up edits to posts made in the
+  last 3 days, and notes when a post has been deleted from Discord.
+- To have a report or suggestion removed from our database, task boards and files, email the address
+  above and name the post. We will remove it, and backups that still hold it are deleted within
+  60 days.
 - If you would rather not have a report read by the Bot at all, do not post it in the forums; you can
   send it to the contact address instead.
 
