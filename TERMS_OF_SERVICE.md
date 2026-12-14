@@ -1,11 +1,11 @@
-# Terms of Service - Tabletop Tavern Bug Report Bot
+# Terms of Service - Tabletop Tavern Messenger
 
 **Effective date:** 14 December 2026
 **Operator:** Memori Studios (the developer of Tabletop Tavern)
 **Discord application ID:** 1489905782584774676
 **Contact:** tj@memoristudios.com
 
-These terms cover the Tabletop Tavern Bug Report Bot, the Discord bot that Memori Studios runs in the official Tabletop Tavern Discord
+These terms cover the Tabletop Tavern Messenger, the Discord bot that Memori Studios runs in the official Tabletop Tavern Discord
 server (the "Bot"). By posting in the `#report-a-bug` or `#suggestions` forum channels of that
 server, you agree to these terms. If you do not agree, do not post there.
 

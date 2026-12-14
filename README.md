@@ -1,6 +1,6 @@
-# Tabletop Tavern Bug Report Bot: Terms and Privacy
+# Tabletop Tavern Messenger: Terms and Privacy
 
-The Tabletop Tavern Bug Report Bot (Discord application ID 1489905782584774676) is run by Memori Studios
+The Tabletop Tavern Messenger (Discord application ID 1489905782584774676) is run by Memori Studios
 in the official Tabletop Tavern Discord server. It keeps player bug reports and suggestions in step with
 the developer's private task boards.
 

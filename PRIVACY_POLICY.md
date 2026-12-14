@@ -1,11 +1,11 @@
-# Privacy Policy - Tabletop Tavern Bug Report Bot
+# Privacy Policy - Tabletop Tavern Messenger
 
 **Effective date:** 14 December 2026
 **Operator:** Memori Studios (the developer of Tabletop Tavern)
 **Discord application ID:** 1489905782584774676
 **Contact:** tj@memoristudios.com
 
-This policy covers the Tabletop Tavern Bug Report Bot, the Discord bot that Memori Studios runs in the official Tabletop Tavern Discord
+This policy covers the Tabletop Tavern Messenger, the Discord bot that Memori Studios runs in the official Tabletop Tavern Discord
 server (the "Bot"). Bug reports sent from inside the game are also covered by the game's own privacy
 policy: https://www.frostbloomgames.com/tabletop-tavern-privacy.
 
